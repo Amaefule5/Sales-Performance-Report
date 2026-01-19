@@ -131,3 +131,5 @@ This dashboard supports:
 ## Conclusion
 
 This Sales Performance Analysis Dashboard demonstrates my ability to work across the full analytics lifecycle, from raw data to business insight. It reflects industry-aligned thinking and practical experience relevant to Business Intelligence and Data Analytics roles.
+
+![Report Layout](https://github.com/Amaefule5/Sales-Performance-Report/blob/main/dashboard%20layout.png)
